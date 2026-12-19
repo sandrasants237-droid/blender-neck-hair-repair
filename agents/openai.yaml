@@ -1,0 +1,4 @@
+interface:
+  display_name: "Blender 头身拼接与发丝修复"
+  short_description: "对接拆件头身，修复颈侧凸起、肤色接缝和发丝误贴肤色，保护原骨骼与动作"
+  default_prompt: "请用 $blender-neck-hair-repair 检查头身接缝、脖子轮廓和发丝贴图，只修模型副本并保留原骨骼和动作。"
